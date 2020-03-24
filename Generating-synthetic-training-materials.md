@@ -11,3 +11,11 @@ $ ketos linegen -f "GL-Suetterlin" <(echo 'Das iſt der zweite Teſt.')
 This results in:
 
 [[images/ketos_suetterlin2.png]]
+
+`ketos` applies a default degradation (i.e. a random introduction of noise) which can (and must be, as the example illustrates) be controlled via various parameters. To disable it, use:
+
+```
+$ ketos linegen --disable-degradation -f "GL-Suetterlin" <(echo 'Das iſt ein Teſt.')
+```
+
+The result will look like the clean image shown above.
