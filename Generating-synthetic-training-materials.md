@@ -6,7 +6,7 @@ Handwritten text recognition (as well as OCR) is nowadays always based on statis
 
 `ketos` is part of the OCR package [`kraken`](http://kraken.re). It falls back to [`Pango`](https://pango.gnome.org/) for the actual rendering and offers many ease-of-use options. The basic invocation needs a font argument and a text file:
 ```
-$ ketos linegen -f "GL-Suetterlin" <(echo 'Das iſt ein Teſt.')
+$ ketos linegen -f "GL-Suetterlin" <(echo 'Das iſt der zweite Teſt.')
 ```
 This results in:
 
