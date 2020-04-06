@@ -26,10 +26,22 @@ The result will look like the clean image shown above.
 
 ```
 $ echo "Das iſt ein Teſt." > test.txt
-$  text2image --text=test.txt --outputbase=test --degrade_image=false --white_noise=false --smooth_noise=false --blur=false --font="GL-Suetterlin Medium"
+$  text2image --text=test.txt --outputbase=test --font="GL-Suetterlin Medium"
 $ convert test.tif -trim +repage text2image_suetterlin.png
 ```
 
-Pls. note that `text2image` does not have a single disable-distortion switch. It also strictly operates on file input. The result of the sample invocation looks like:
+Since `text2image` strictly operates on file input, the sample line has to be saved to intermediate file. The result of the sample invocation looks like:
 
 [[images/text2image_suetterlin.png]]
+
+As with `ketos`, the generated line image is hardly readable. To disable the degradation, use:
+
+```
+$ echo "Das iſt der zweite Teſt." > test.txt
+$  text2image --text=test.txt --outputbase=test --degrade_image=false --white_noise=false --smooth_noise=false --blur=false --font="GL-Suetterlin Medium"
+$ convert test.tif -trim +repage text2image_suetterlin2.png
+```
+
+Please note that each noising option has to be disabled separately. Since the resulting image does not look as clean as the `ketos` version, there one or another degradation option might still be at work:
+
+[[images/text2image_suetterlin2.png]]
