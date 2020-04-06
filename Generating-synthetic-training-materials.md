@@ -19,3 +19,7 @@ $ ketos linegen --disable-degradation -f "GL-Suetterlin" <(echo 'Das iſt ein Te
 ```
 
 The result will look like the clean image shown above.
+
+# Generating line images with *text2image*
+
+`text2image` is part of the training tools of the OCR package [Tesseract](https://github.com/tesseract-ocr/tesseract). It also uses `Pango` as the underlying font rendering engine.
