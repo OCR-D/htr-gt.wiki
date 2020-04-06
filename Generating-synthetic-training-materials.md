@@ -22,4 +22,14 @@ The result will look like the clean image shown above.
 
 # Generating line images with *text2image*
 
-`text2image` is part of the training tools of the OCR package [Tesseract](https://github.com/tesseract-ocr/tesseract). It also uses `Pango` as the underlying font rendering engine.
+`text2image` is part of the training tools of the OCR package [Tesseract](https://github.com/tesseract-ocr/tesseract). It also uses `Pango` as the underlying font rendering engine. In contrast to `ketos`, `text2image` creates *page images* (instead of line images). A simple post processing step is needed to ensure the compatibility with the training procedures for `kraken`, `Calamari` and `Tesseract` (via `tesstrain`):
+
+```
+$ echo "Das iſt ein Teſt." > test.txt
+$  text2image --text=test.txt --outputbase=test --degrade_image=false --white_noise=false --smooth_noise=false --blur=false --font="GL-Suetterlin Medium"
+$ convert test.tif -trim +repage text2image_suetterlin.png
+```
+
+Pls. note that `text2image` does not have a single disable-distortion switch. It also strictly operates on file input. The result of the sample invocation looks like:
+
+[[images/text2image_suetterlin.png]]
