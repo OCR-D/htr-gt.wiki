@@ -42,6 +42,6 @@ $  text2image --text=test.txt --outputbase=test --degrade_image=false --white_no
 $ convert test.tif -trim +repage text2image_suetterlin2.png
 ```
 
-Please note that each noising option has to be disabled separately. Since the resulting image does not look as clean as the `ketos` version, there one or another degradation option might still be at work:
+Please note that each noising option has to be disabled separately. Since the resulting image does not look as clean as the `ketos` version, one or the other degradation option might still be at work:
 
 [[images/text2image_suetterlin2.png]]
