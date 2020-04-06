@@ -38,10 +38,12 @@ As with `ketos`, the generated line image is hardly readable. To disable the deg
 
 ```
 $ echo "Das iſt der zweite Teſt." > test.txt
-$  text2image --text=test.txt --outputbase=test --degrade_image=false --white_noise=false --smooth_noise=false --blur=false --font="GL-Suetterlin Medium"
+$  text2image --text=test.txt --outputbase=test --degrade_image=false --font="GL-Suetterlin Medium"
 $ convert test.tif -trim +repage text2image_suetterlin2.png
 ```
 
-Please note that each noising option has to be disabled separately. Since the resulting image does not look as clean as the `ketos` version, one or the other degradation option might still be at work:
+`text2image` has two principle noising options: degradation and distortion. The former is activated per default while the later is not. The resulting image does not look as clean as the `ketos` version. It is not clear yet why this is the case.
 
 [[images/text2image_suetterlin2.png]]
+
+Degradation and distortion include multiple sub-processes, which can be activated separately.
