@@ -26,11 +26,11 @@ The result will look like the clean image shown above.
 
 ```
 $ echo "Das iſt ein Teſt." > test.txt
-$  text2image --text=test.txt --outputbase=test --font="GL-Suetterlin Medium"
+$ text2image --text=test.txt --outputbase=test --font="GL-Suetterlin Medium"
 $ convert test.tif -trim +repage text2image_suetterlin.png
 ```
 
-Since `text2image` strictly operates on file input, the sample line has to be saved to intermediate file. The result of the sample invocation looks like:
+Since `text2image` strictly operates on file input, the sample line has to be saved to an intermediate file. The result of the sample invocation looks like:
 
 [[images/text2image_suetterlin.png]]
 
